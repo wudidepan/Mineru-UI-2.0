@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+
+# Auto-generated GUI config (contains local file paths)
+mineru_gui_config.json
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary & backup files
+*.bak
+_selftest*
+_tmp_*
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
