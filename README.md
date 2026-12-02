@@ -191,7 +191,7 @@ Windows 上 `lmdeploy` 引擎依赖 `triton`，通常无法直接安装使用。
 
 - MinerU：4.x（验证版本 `4.2.3`）
 - PyTorch：CUDA 版（`cu132` / `cu126` 自动回退）
-- VLM 引擎：`llama-cpp`（GGUF，8 GB 显存即可流畅运行）
+- VLM 引擎：`llama-cpp`（GGUF，8 GB 显存即可流畅运行，实测占用在 4 GB ）
 - 解析耗时参考：模型已加载时单页约 5–15 秒
 
 ---
